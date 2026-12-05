@@ -1,0 +1,239 @@
+
+.watch-page {
+  min-height: 100vh;
+  background: #09090d;
+  color: #f4f4f7;
+}
+
+.watch-header {
+  height: 70px;
+  padding: 0 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff12;
+  background: #0c0c11;
+}
+
+.watch-back {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #aaaab8;
+  background: transparent;
+  border: 0;
+  font-size: 13px;
+}
+
+.watch-back:hover { color: white; }
+
+.watch-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.watch-brand > span:last-child { color: #bd8aff; }
+
+.watch-brand-icon {
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  border-radius: 10px;
+  color: white;
+  background: linear-gradient(135deg,#a855f7,#6d28d9);
+}
+
+.watch-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 28px;
+  max-width: 1550px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.watch-main { min-width: 0; }
+
+.player-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid #ffffff15;
+  border-radius: 17px;
+}
+
+.video-element {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  background: #000;
+}
+
+.watch-details h1 {
+  margin: 21px 0 8px;
+  font-size: 22px;
+  line-height: 1.4;
+  letter-spacing: -.5px;
+}
+
+.watch-stats {
+  color: #858592;
+  font-size: 12px;
+}
+
+.watch-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 20px 0;
+  border-bottom: 1px solid #ffffff15;
+}
+
+.channel-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.watch-avatar {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#a855f7,#5b21b6);
+  font-weight: 700;
+}
+
+.channel-name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 95px;
+}
+
+.channel-name strong { font-size: 13px; }
+.channel-name span { font-size: 10px; color: #858592; }
+
+.subscribe-button {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  background: #a855f7;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.subscribe-button.subscribed {
+  background: #ffffff14;
+  color: #d4c4e8;
+}
+
+.action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.action-button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  border: 1px solid #ffffff14;
+  border-radius: 10px;
+  background: #ffffff09;
+  color: #d2d2dc;
+  font-size: 11px;
+}
+
+.action-button:hover,
+.action-button.liked {
+  background: #a855f72a;
+  border-color: #a855f766;
+  color: #d7b5ff;
+}
+
+.video-description {
+  margin-top: 17px;
+  padding: 17px;
+  border: 1px solid #ffffff12;
+  border-radius: 13px;
+  background: #ffffff08;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.video-description p {
+  margin: 7px 0 0;
+  color: #b1b1bf;
+}
+
+.video-credit { color: #bd8aff !important; }
+
+.watch-sidebar h2 {
+  font-size: 16px;
+  margin: 0 0 17px;
+}
+
+.up-next-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #ffffff13;
+  border-radius: 13px;
+  background: #ffffff07;
+}
+
+.up-next-placeholder {
+  flex: 0 0 85px;
+  aspect-ratio: 16 / 9;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: linear-gradient(135deg,#251638,#11111b);
+  color: #bd8aff;
+}
+
+.up-next-card strong { font-size: 11px; }
+.up-next-card p { color: #858592; font-size: 10px; }
+
+.player-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #a855f711;
+  color: #c69aff;
+  font-size: 11px;
+}
+
+@media (max-width: 850px) {
+  .watch-layout {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .watch-sidebar { margin-top: 10px; }
+}
+
+@media (max-width: 550px) {
+  .watch-header { padding: 0 14px; }
+  .watch-back span { display: none; }
+  .watch-layout { padding: 12px; }
+  .watch-details h1 { font-size: 18px; }
+  .watch-actions { align-items: flex-start; flex-direction: column; }
+  .player-frame { border-radius: 10px; }
+}
