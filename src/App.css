@@ -108,6 +108,21 @@ button { cursor: pointer; }
 .more-button { padding: 3px; }
 .empty-state { color: #9292a0; padding: 40px 0; text-align: center; }
 
+@keyframes skeleton-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #191923 25%, #242433 50%, #191923 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.4s ease-in-out infinite;
+}
+.skeleton-avatar { border-radius: 50%; }
+.skeleton-line { border-radius: 6px; }
+.skeleton-title { height: 14px; width: 90%; margin-bottom: 8px; }
+.skeleton-title-short { height: 14px; width: 65%; margin-bottom: 10px; }
+.skeleton-meta { height: 10px; width: 45%; border-radius: 5px; }
+
 .shorts-section { margin-top: 50px; }
 .shorts-placeholder { display: flex; align-items: center; gap: 18px; padding: 25px; border: 1px solid #ffffff12; border-radius: 17px; background: #ffffff05; }
 .shorts-icon { width: 55px; height: 55px; display: grid; place-items: center; border-radius: 16px; background: #a855f725; color: #c084fc; }
