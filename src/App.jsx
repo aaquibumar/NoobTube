@@ -1073,9 +1073,23 @@ if (activeNav === "Playlists") {
           </div>
 
              {youtubeLoading ? (
-              <div className="empty-state">
-              Loading real YouTube videos...
-              </div>
+              <>
+                <p className="video-loading-status" role="status">Loading videos…</p>
+                <div className="video-grid" aria-hidden="true">
+                  {Array.from({ length: 6 }, (_, index) => (
+                    <div className="video-card" key={index}>
+                      <div className="thumbnail skeleton-shape" />
+                      <div className="video-info">
+                        <div className="channel-avatar skeleton-shape" />
+                        <div className="video-text">
+                          <div className="skeleton-line skeleton-title skeleton-shape" />
+                          <div className="skeleton-line skeleton-channel skeleton-shape" />
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </>
                ) : youtubeError ? (
                <div className="empty-state">
                  {youtubeError}
