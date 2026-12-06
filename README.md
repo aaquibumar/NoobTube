@@ -1,3 +1,4 @@
+[![NoobTube CI](https://github.com/aaquibumar/NoobTube/actions/workflows/ci.yml/badge.svg)](https://github.com/aaquibumar/NoobTube/actions/workflows/ci.yml)
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
